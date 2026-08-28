@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Embroidery Short Tricks | Learn Embroidery</title>
+
+    <meta name="description"
+        content="Learn embroidery with Embroidery Short Tricks. Practical courses taught by Akash with 13+ years of embroidery experience.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #fffaf5;
+            color: #292929;
+            line-height: 1.6;
+        }
+
+        /* HEADER */
+
+        header {
+            background: white;
+            padding: 15px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .logo img {
+            width: 55px;
+            height: 55px;
+            object-fit: contain;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #b85c38;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 650px;
+            padding: 100px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background:
+                radial-gradient(circle at top left, #f7e8dc, transparent 45%),
+                #fffaf5;
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: #f7e8dc;
+            color: #9b4d2f;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 60px;
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 span {
+            color: #b85c38;
+        }
+
+        .hero p {
+            color: #666;
+            font-size: 19px;
+            max-width: 700px;
+            margin: auto auto 30px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 25px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: #b85c38;
+            color: white;
+        }
+
+        .primary:hover {
+            background: #934529;
+            transform: translateY(-2px);
+        }
+
+        .secondary {
+            border: 2px solid #b85c38;
+            color: #b85c38;
+        }
+
+        .secondary:hover {
+            background: #b85c38;
+            color: white;
+        }
+
+        /* EXPERIENCE */
+
+        .experience {
+            padding: 70px 8%;
+            background: #292929;
+            color: white;
+        }
+
+        .experience-grid {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            text-align: center;
+        }
+
+        .stat h2 {
+            font-size: 42px;
+            color: #f3c5ad;
+        }
+
+        .stat p {
+            color: #ddd;
+        }
+
+        /* COURSES */
+
+        .courses {
+            padding: 90px 8%;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+        }
+
+        .section-heading h2 {
+            font-size: 40px;
+            margin-bottom: 12px;
+        }
+
+        .section-heading p {
+            color: #777;
+        }
+
+        .course-grid {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        .course-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .course-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .course-image {
+            height: 180px;
+            background: #ead1c0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+
+        .course-content {
+            padding: 25px;
+        }
+
+        .course-content h3 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        .course-content p {
+            color: #666;
+            margin-bottom: 18px;
+        }
+
+        .course-meta {
+            display: flex;
+            justify-content: space-between;
+            color: #777;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .course-btn {
+            display: block;
+            text-align: center;
+            background: #b85c38;
+            color: white;
+            padding: 12px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* TEACHER */
+
+        .teacher {
+            padding: 90px 8%;
+            background: #f7e8dc;
+        }
+
+        .teacher-container {
+            max-width: 1000px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .teacher-text h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .teacher-text p {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .teacher-card {
+            background: white;
+            padding: 45px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .teacher-icon {
+            font-size: 70px;
+            margin-bottom: 15px;
+        }
+
+        .teacher-card h3 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .teacher-card p {
+            color: #777;
+        }
+
+        /* CERTIFICATE */
+
+        .certificate {
+            padding: 90px 8%;
+            text-align: center;
+        }
+
+        .certificate-box {
+            max-width: 850px;
+            margin: auto;
+            background: white;
+            padding: 50px 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+        }
+
+        .certificate-box span {
+            font-size: 55px;
+        }
+
+        .certificate-box h2 {
+            font-size: 35px;
+            margin: 15px 0;
+        }
+
+        .certificate-box p {
+            max-width: 650px;
+            margin: auto;
+            color: #666;
+        }
+
+        /* CTA */
+
+        .cta {
+            padding: 80px 8%;
+            background: #292929;
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            color: #ddd;
+            margin-bottom: 25px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #1f1f1f;
+            color: white;
+            padding: 30px 8%;
+            text-align: center;
+        }
+
+        footer p {
+            margin: 5px;
+            color: #bbb;
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 800px) {
+
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero {
+                min-height: 550px;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .experience-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .course-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .teacher-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+
+        <div class="logo">
+
+            <img src="image/logo.png" alt="Embroidery Short Tricks Logo">
+
+            <span>Embroidery Short Tricks</span>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                🧵 Learn From 13+ Years of Experience
+            </div>
+
+            <h1>
+                Master the Art of
+                <span>Embroidery</span>
+            </h1>
+
+            <p>
+                Learn practical embroidery techniques through
+                easy-to-follow courses designed to help you improve
+                your skills step by step.
+            </p>
+
+            <div class="buttons">
+
+                <a href="courses.html" class="btn primary">
+                    Explore Courses
+                </a>
+
+                <a href="about.html" class="btn secondary">
+                    Meet Akash
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATS -->
+
+    <section class="experience">
+
+        <div class="experience-grid">
+
+            <div class="stat">
+
+                <h2>13+</h2>
+
+                <p>Years of Experience</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>🧵</h2>
+
+                <p>Practical Embroidery Learning</p>
+
+            </div>
+
+            <div class="stat">
+
+                <h2>🏆</h2>
+
+                <p>Course Completion Certificates</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- COURSES -->
+
+    <section class="courses">
+
+        <div class="section-heading">
+
+            <h2>Learn With Our Courses</h2>
+
+            <p>
+                Start with the basics and gradually develop
+                your embroidery skills.
+            </p>
+
+        </div>
+
+
+        <div class="course-grid">
+
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    🧵
+                </div>
+
+                <div class="course-content">
+
+                    <h3>Embroidery Basics</h3>
+
+                    <p>
+                        Learn essential embroidery tools,
+                        stitches and beginner techniques.
+                    </p>
+
+                    <div class="course-meta">
+
+                        <span>Beginner</span>
+                        <span>10 Lessons</span>
+
+                    </div>
+
+                    <a href="course.html" class="course-btn">
+    View Course
+</a>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    ✨
+                </div>
+
+                <div class="course-content">
+
+                    <h3>Advanced Embroidery</h3>
+
+                    <p>
+                        Improve your skills with advanced
+                        embroidery techniques.
+                    </p>
+
+                    <div class="course-meta">
+
+                        <span>Advanced</span>
+                        <span>15 Lessons</span>
+
+                    </div>
+
+                    <a href="courses.html" class="course-btn">
+                        View Course
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <div class="course-image">
+                    🎨
+                </div>
+
+                <div class="course-content">
+
+                    <h3>Embroidery Design</h3>
+
+                    <p>
+                        Learn how to create beautiful embroidery
+                        designs from your ideas.
+                    </p>
+
+                    <div class="course-meta">
+
+                        <span>Intermediate</span>
+                        <span>12 Lessons</span>
+
+                    </div>
+
+                    <a href="courses.html" class="course-btn">
+                        View Course
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEACHER -->
+
+    <section class="teacher">
+
+        <div class="teacher-container">
+
+            <div class="teacher-text">
+
+                <h2>Learn With Akash</h2>
+
+                <p>
+                    Embroidery Short Tricks is taught by Akash,
+                    bringing more than 13 years of embroidery
+                    experience to every lesson.
+                </p>
+
+                <p>
+                    The goal is simple: make embroidery easier
+                    to understand through practical,
+                    step-by-step learning.
+                </p>
+
+                <a href="about.html" class="btn primary">
+                    About Akash
+                </a>
+
+            </div>
+
+
+            <div class="teacher-card">
+
+                <div class="teacher-icon">
+                    👨‍🏫
+                </div>
+
+                <h3>Akash</h3>
+
+                <p>
+                    Embroidery Teacher
+                </p>
+
+                <p>
+                    13+ Years of Experience
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CERTIFICATE -->
+
+    <section class="certificate">
+
+        <div class="certificate-box">
+
+            <span>🏆</span>
+
+            <h2>Earn Your Certificate</h2>
+
+            <p>
+                Complete your course and receive a certificate
+                of completion from Embroidery Short Tricks.
+                The certificate system will be connected to
+                the platform as we build the student dashboard.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>Ready to Start Learning?</h2>
+
+        <p>
+            Explore our courses and begin your embroidery journey.
+        </p>
+
+        <a href="courses.html" class="btn primary">
+            Explore Courses
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 Embroidery Short Tricks. All rights reserved.</p>
+
+        <p>Learn with Akash 🧵</p>
+
+    </footer>
+
+</body>
+
+</html>
